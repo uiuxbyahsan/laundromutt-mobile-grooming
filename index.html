@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
 <title>LaundroMutt Mobile Grooming — All-Natural Pet Grooming, Long Island</title>
-<meta name="description" content="LaundroMutt Mobile Grooming — all-natural, stress-free mobile pet grooming that comes to you across Nassau &amp; Suffolk County, Long Island. 98% recommended. Book your pet's appointment in minutes." />
+<meta name="description" content="LaundroMutt Mobile Grooming — all-natural, stress-free mobile pet grooming that comes to you across Nassau &amp; Suffolk County, Long Island. Book your pet's appointment in minutes." />
 <meta name="theme-color" content="#3f6d55" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,6 +19,9 @@
     --rad:16px; --rad-lg:26px; --max:1160px; --shadow:0 24px 50px -26px rgba(38,56,47,.34);
   }
   *{box-sizing:border-box;margin:0;padding:0}
+  .concept-bar{position:fixed;left:0;right:0;bottom:0;z-index:2000;background:#14141a;color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-weight:600;font-size:12px;line-height:1.35;text-align:center;padding:9px 16px;box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .concept-bar b{color:#ffd166;font-weight:700}
+  body{padding-bottom:48px}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{background:var(--cream);color:var(--ink);font-family:"Nunito",system-ui,sans-serif;line-height:1.65;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -154,10 +158,14 @@
   .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
   .msheet nav a{font-family:"Baloo 2";font-weight:700;font-size:1.7rem;padding:.6rem 0;border-bottom:1px solid var(--line2)}
   .mclose{background:#fff;border:1px solid var(--line);border-radius:12px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+
+  /* uniform nav CTA sizing */
+  header.nav .btn{padding:.62em 1.25em;font-size:.82rem;line-height:1.1;white-space:nowrap}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.remove('no-js');</script>
+<div class="concept-bar">Design concept by <b>Ahsan Saleem</b> &middot; Not the official LaundroMutt Mobile Grooming website.</div>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
@@ -200,7 +208,7 @@
         </div>
         <div class="hero-rev reveal">
           <span class="stars">★★★★★</span>
-          <span>98% recommended · 58 reviews</span>
+          <span>Cage-free, one-on-one care</span>
         </div>
       </div>
       <div class="hero-media reveal">
@@ -312,7 +320,7 @@
         <div class="intake-done" id="intakeDone">
           <div class="e">🎉</div>
           <h3>All done!</h3>
-          <p id="doneMsg">Thanks! Your intake is in — we'll text you to confirm your pet's mobile grooming appointment.</p>
+          <p id="doneMsg">Demo only. No request was sent. Please contact the business directly.</p>
         </div>
       </div>
     </div>
@@ -376,7 +384,7 @@
     if(cur<steps.length-1){cur++;show();}
     else{
       var pet=document.getElementById('pet').value||'your pet';
-      document.getElementById('doneMsg').textContent='Thanks! '+pet+'’s intake is in — we’ll text you to confirm the mobile grooming appointment.';
+      document.getElementById('doneMsg').textContent='Demo only. No request was sent. Please contact the business directly.';
       document.getElementById('intakeForm').style.display='none';
       document.getElementById('prog').style.display='none';
       document.getElementById('intakeDone').classList.add('on');
