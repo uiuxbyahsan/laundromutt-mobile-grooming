@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LaundroMutt Mobile Grooming — All-Natural Pet Grooming, Long Island</title>
+<meta name="description" content="LaundroMutt Mobile Grooming — all-natural, stress-free mobile pet grooming that comes to you across Nassau &amp; Suffolk County, Long Island. 98% recommended. Book your pet's appointment in minutes." />
+<meta name="theme-color" content="#3f6d55" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --sage:#4f8268; --sage-d:#3a6450; --forest:#26382f; --forest2:#2f473b;
+    --cream:#f7f2e8; --cream2:#efe7d5; --paper:#ffffff; --ink:#26382f; --ink2:#4a5f54;
+    --coral:#e8835a; --coral-d:#c2561f; --coral-tx:#a8461c; --sun:#f2b705; --muted:#5c6c62; --line:#e2dccc; --line2:#efe9db;
+    --rad:16px; --rad-lg:26px; --max:1160px; --shadow:0 24px 50px -26px rgba(38,56,47,.34);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--cream);color:var(--ink);font-family:"Nunito",system-ui,sans-serif;line-height:1.65;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:"Baloo 2",system-ui,sans-serif;font-weight:700;line-height:1.1}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+  .kicker{font-family:"Baloo 2";font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sage-d)}
+
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:"Baloo 2";font-weight:700;font-size:1rem;padding:.8em 1.7em;border-radius:999px;cursor:pointer;border:2px solid transparent;transition:transform .25s cubic-bezier(.3,1.3,.5,1),box-shadow .25s,background .25s}
+  .btn-coral{background:var(--coral-d);color:#fff;box-shadow:0 12px 24px -12px rgba(194,86,31,.5)}
+  .btn-coral:hover{transform:translateY(-3px) scale(1.02);background:#a8461c}
+  .btn-sage{background:var(--sage-d);color:#fff}
+  .btn-sage:hover{transform:translateY(-3px) scale(1.02);background:var(--forest2)}
+  .btn-cream{background:#fff;color:var(--sage-d);border-color:var(--line)}
+  .btn-cream:hover{transform:translateY(-3px) scale(1.02);background:var(--cream)}
+
+  .brand{display:flex;align-items:center;gap:.55rem}
+  .brand .m{width:42px;height:42px;flex:none}
+  .brand b{font-family:"Baloo 2";font-weight:800;font-size:1.18rem;line-height:1}
+  .brand b small{display:block;font-family:"Nunito";font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(247,242,232,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.nav.scrolled{border-color:var(--line);background:rgba(255,255,255,.96)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:78px}
+  nav.links{display:flex;gap:2rem;align-items:center}
+  nav.links a{font-family:"Nunito";font-weight:700;font-size:.95rem;color:var(--ink2);transition:color .2s}
+  nav.links a:hover{color:var(--sage-d)}
+  .burger{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:46px;height:46px;cursor:pointer;color:var(--ink);align-items:center;justify-content:center}
+  @media(max-width:940px){nav.links{display:none}.nav .btn{display:none}.burger{display:flex}}
+
+  .hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,70px) 0 clamp(50px,7vw,80px)}
+  .hero::before{content:"";position:absolute;top:-25%;left:-10%;width:50vw;max-width:560px;height:50vw;max-height:560px;background:radial-gradient(circle,rgba(79,130,104,.16),transparent 64%);z-index:0}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:2.5rem}}
+  .hero .pill{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1em;font-family:"Baloo 2";font-weight:600;font-size:.9rem;color:var(--sage-d);box-shadow:0 8px 20px -14px rgba(38,56,47,.3)}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.7rem);font-weight:800;margin:1.1rem 0 1.1rem}
+  .hero h1 em{font-style:normal;color:var(--coral-tx)}
+  .hero p.lead{font-size:clamp(1.08rem,2vw,1.26rem);color:var(--ink2);max-width:44ch;margin-bottom:2rem;font-weight:600}
+  .hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+  .hero-rev{display:flex;align-items:center;gap:.6rem;margin-top:2rem;font-size:.92rem;color:var(--ink2);font-weight:700}
+  .hero-rev .stars{color:var(--sun);letter-spacing:1px}
+  .hero-media{position:relative}
+  .hero-media .ph{border-radius:var(--rad-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);border:5px solid #fff}
+  .hero-media .ph img{width:100%;height:100%;object-fit:cover}
+  .hero-media .tag{position:absolute;bottom:-14px;left:-14px;background:var(--sun);color:#3a2d00;font-family:"Baloo 2";font-weight:700;padding:.6rem 1rem;border-radius:14px;font-size:.92rem;box-shadow:0 14px 28px -16px rgba(0,0,0,.4);transform:rotate(-4deg)}
+  @media(max-width:520px){.hero-media .tag{left:6px}}
+
+  section{padding:clamp(64px,8vw,110px) 0}
+  .sec-head{max-width:620px;margin:0 auto 3rem;text-align:center}
+  .sec-head h2{font-size:clamp(2.1rem,5vw,3.3rem);margin:.5rem 0 1rem;font-weight:800}
+  .sec-head p{color:var(--muted);font-size:1.08rem}
+
+  /* steps */
+  .how{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .step{text-align:center;padding:1rem}
+  .step .e{font-size:2.6rem;margin-bottom:.6rem}
+  .step h3{font-size:1.4rem;margin-bottom:.3rem}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem}
+  .svc{background:var(--paper);border:1px solid var(--line2);border-radius:var(--rad-lg);padding:2rem 1.8rem;transition:transform .35s,box-shadow .35s}
+  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .svc .ic{width:58px;height:58px;border-radius:16px;background:var(--cream2);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;font-size:1.7rem}
+  .svc h3{font-size:1.4rem;margin-bottom:.3rem}
+  .svc p{color:var(--muted);font-size:.92rem}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  @media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}}
+  .gal figure{border-radius:var(--rad);overflow:hidden;aspect-ratio:1/1;border:3px solid #fff;box-shadow:var(--shadow)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .gal figure:hover img{transform:scale(1.07)}
+
+  /* intake */
+  .intake{background:var(--forest);color:var(--cream)}
+  .intake .sec-head h2{color:#fff}
+  .intake .sec-head p{color:rgba(247,242,232,.76)}
+  .intake .kicker{color:var(--sun)}
+  .intake-card{max-width:680px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:var(--rad-lg);padding:clamp(1.6rem,3.5vw,2.6rem)}
+  .prog{display:flex;gap:.4rem;margin-bottom:1.6rem}
+  .prog i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.14)}
+  .prog i.on{background:var(--sun)}
+  .step-q{display:none}
+  .step-q.on{display:block;animation:fade .4s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .step-q h3{font-size:1.6rem;color:#fff;margin-bottom:1.2rem}
+  .fld{margin-bottom:1rem}
+  .fld label{display:block;font-family:"Baloo 2";font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--sun);margin-bottom:.4rem}
+  .fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.85rem 1rem;color:#fff;font-family:"Nunito";font-weight:600;font-size:1rem;transition:border-color .2s}
+  .fld input::placeholder,.fld textarea::placeholder{color:rgba(247,242,232,.62)}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--sun)}
+  .fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23f2b705' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+  .fld select option{color:#111;background:#fff}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:460px){.row2{grid-template-columns:1fr}}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.55em 1em;font-family:"Baloo 2";font-weight:600;font-size:.9rem;cursor:pointer;transition:all .2s}
+  .chip input{display:none}
+  .chip.on{background:var(--sun);color:#3a2d00;border-color:var(--sun)}
+  .intake-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.4rem}
+  .intake-nav .btn{flex:0 0 auto}
+  .ghost-btn{background:none;border:none;color:rgba(247,242,232,.7);font-family:"Baloo 2";font-weight:600;cursor:pointer;font-size:.95rem}
+  .intake-done{display:none;text-align:center}
+  .intake-done.on{display:block;animation:fade .5s ease}
+  .intake-done .e{font-size:3rem}
+  .intake-done h3{font-size:2rem;color:#fff;margin:.4rem 0 .6rem}
+  .intake-done p{color:rgba(247,242,232,.82);max-width:42ch;margin:0 auto}
+
+  /* contact strip */
+  .cta-strip{background:var(--coral-d);color:#fff;text-align:center}
+  .cta-strip h2{color:#fff;font-size:clamp(2rem,5vw,3rem);margin-bottom:.6rem}
+  .cta-strip p{font-size:1.1rem;color:#fff;margin-bottom:1.6rem}
+  .cta-strip .btn{background:#fff;color:#a8461c}
+
+  footer{background:var(--forest);color:rgba(247,242,232,.62);padding:3rem 0 2rem;text-align:center}
+  footer .brand{justify-content:center;margin-bottom:1rem}
+  footer .brand b{color:#fff}
+  footer .fl{display:flex;justify-content:center;gap:1.8rem;margin:1.2rem 0;flex-wrap:wrap}
+  footer .fl a{font-family:"Nunito";font-weight:700;font-size:.9rem;color:rgba(247,242,232,.72)}
+  footer .fl a:hover{color:var(--sun)}
+  footer .fb{border-top:1px solid rgba(255,255,255,.12);padding-top:1.4rem;margin-top:1.4rem;font-size:.82rem}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .no-js .reveal{opacity:1;transform:none}
+
+  .msheet{position:fixed;inset:0;z-index:70;background:var(--cream);display:none;flex-direction:column;padding:2rem clamp(20px,6vw,40px)}
+  .msheet.on{display:flex}
+  .msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
+  .msheet nav a{font-family:"Baloo 2";font-weight:700;font-size:1.7rem;padding:.6rem 0;border-bottom:1px solid var(--line2)}
+  .mclose{background:#fff;border:1px solid var(--line);border-radius:12px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="LaundroMutt Mobile Grooming — home">
+      <svg class="m" viewBox="0 0 44 44" fill="none"><rect width="44" height="44" rx="13" fill="#4f8268"/><path d="M15 18c-1.6 0-2.8-1.4-2.8-3S13.4 12 15 12s2.4 1.4 2.4 3-1 3-2.4 3zm14 0c-1.4 0-2.4-1.4-2.4-3s1-3 2.4-3 2.8 1.4 2.8 3-1.2 3-2.8 3zM22 32c-4 0-7-2.5-7-5.5 0-2.3 2-3.5 3.5-4.8C19.6 20.6 20.6 19 22 19s2.4 1.6 3.5 2.7C27 23 29 24.2 29 26.5c0 3-3 5.5-7 5.5z" fill="#f7f2e8"/><circle cx="10.5" cy="21.5" r="2.3" fill="#f2b705"/><circle cx="33.5" cy="21.5" r="2.3" fill="#f2b705"/></svg>
+      <b>LaundroMutt<small>Mobile Grooming</small></b>
+    </a>
+    <nav class="links">
+      <a href="#how">How It Works</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Our Clients</a>
+      <a href="#book">Book</a>
+    </nav>
+    <a href="#book" class="btn btn-coral">Book now</a>
+    <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="brand"><b>LaundroMutt</b></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav>
+    <a href="#how" class="mlink">How It Works</a>
+    <a href="#services" class="mlink">Services</a>
+    <a href="#gallery" class="mlink">Our Clients</a>
+    <a href="#book" class="mlink">Book</a>
+    <a href="tel:+19173449244" class="mlink" style="color:var(--sage-d)">(917) 344-9244</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill reveal">🐾 Nassau &amp; Suffolk County · We come to you</span>
+        <h1 class="reveal">Grooming that comes <em>to your door</em>.</h1>
+        <p class="lead reveal">All-natural, stress-free mobile pet grooming right outside your home — no cages, no car rides, no waiting rooms. Just happy, fresh, beautiful pets.</p>
+        <div class="hero-cta reveal">
+          <a href="#book" class="btn btn-coral">Book your pet →</a>
+          <a href="#how" class="btn btn-cream">How it works</a>
+        </div>
+        <div class="hero-rev reveal">
+          <span class="stars">★★★★★</span>
+          <span>98% recommended · 58 reviews</span>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <div class="ph"><img src="assets/hero.jpg" alt="A freshly groomed, happy dog inside the LaundroMutt mobile grooming van"></div>
+        <span class="tag">Fresh &amp; happy! 🐶</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how" class="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">So simple</span>
+        <h2>Grooming day, minus the stress.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="e">📅</div><h3>Book online</h3><p>Fill in our quick intake and pick a day that works for you.</p></div>
+        <div class="step reveal"><div class="e">🚐</div><h3>We come to you</h3><p>Our fully-equipped van pulls up right outside your home.</p></div>
+        <div class="step reveal"><div class="e">✨</div><h3>One happy pet</h3><p>Your pet is pampered one-on-one and back to you fresh &amp; fluffy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">All-natural grooming</span>
+        <h2>The full spa treatment.</h2>
+        <p>Gentle, natural products and one-on-one care for dogs <em>and</em> cats.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal"><div class="ic">🛁</div><h3>Bath &amp; Brush</h3><p>All-natural shampoo, blow-dry and brush-out for a soft, fresh coat.</p></article>
+        <article class="svc reveal"><div class="ic">✂️</div><h3>Full Groom</h3><p>Breed-specific styling, trim and tidy — looking their very best.</p></article>
+        <article class="svc reveal"><div class="ic">🐱</div><h3>Cat Grooming</h3><p>Yes, we groom cats too — calmly and cage-free in the van.</p></article>
+        <article class="svc reveal"><div class="ic">🐾</div><h3>Nails, Ears &amp; More</h3><p>Nail trims, ear cleaning, teeth brushing and de-shedding add-ons.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Our happy clients</span>
+        <h2>Freshly groomed &amp; feeling good.</h2>
+      </div>
+      <div class="gal">
+        <figure class="reveal"><img src="assets/g1.jpg" alt="Freshly groomed terrier with a bandana" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/g2.jpg" alt="Happy groomed Yorkie" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/cat.jpg" alt="A cat groomed cage-free in the mobile van" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/g3.jpg" alt="A freshly groomed dog in the LaundroMutt van" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTAKE -->
+  <section id="book" class="intake">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">New client intake</span>
+        <h2>Let's meet your pet.</h2>
+        <p>Three quick steps and you're booked. No account, no hassle.</p>
+      </div>
+      <div class="intake-card reveal">
+        <div class="prog" id="prog"><i class="on"></i><i></i><i></i></div>
+        <form id="intakeForm">
+          <div class="step-q on" data-s="0">
+            <h3>Tell us about your pet 🐾</h3>
+            <div class="row2">
+              <div class="fld"><label for="pet">Pet's name</label><input id="pet" type="text" placeholder="e.g. Bella" required></div>
+              <div class="fld"><label for="type">Dog or cat?</label><select id="type"><option>Dog</option><option>Cat</option></select></div>
+            </div>
+            <div class="row2">
+              <div class="fld"><label for="breed">Breed</label><input id="breed" type="text" placeholder="e.g. Yorkie"></div>
+              <div class="fld"><label for="size">Size</label><select id="size"><option>Small</option><option>Medium</option><option>Large</option><option>X-Large</option></select></div>
+            </div>
+          </div>
+          <div class="step-q" data-s="1">
+            <h3>What does your pet need? ✨</h3>
+            <div class="fld"><label>Services</label>
+              <div class="chips" id="svcChips">
+                <label class="chip"><input type="checkbox" checked>Bath &amp; Brush</label>
+                <label class="chip"><input type="checkbox">Full Groom</label>
+                <label class="chip"><input type="checkbox">Nail Trim</label>
+                <label class="chip"><input type="checkbox">De-shed</label>
+                <label class="chip"><input type="checkbox">Teeth Brushing</label>
+              </div>
+            </div>
+            <div class="fld"><label for="notes">Anything we should know?</label><textarea id="notes" rows="2" placeholder="Temperament, matting, special needs…"></textarea></div>
+          </div>
+          <div class="step-q" data-s="2">
+            <h3>Where &amp; when? 🚐</h3>
+            <div class="row2">
+              <div class="fld"><label for="name">Your name</label><input id="name" type="text" required placeholder="Your name"></div>
+              <div class="fld"><label for="phone">Phone</label><input id="phone" type="tel" required placeholder="Your number"></div>
+            </div>
+            <div class="row2">
+              <div class="fld"><label for="town">Town / ZIP</label><input id="town" type="text" placeholder="e.g. Hicksville 11801"></div>
+              <div class="fld"><label for="date">Preferred date</label><input id="date" type="date"></div>
+            </div>
+          </div>
+          <div class="intake-nav">
+            <button type="button" class="ghost-btn" id="backBtn" style="visibility:hidden">← Back</button>
+            <button type="button" class="btn btn-coral" id="nextBtn">Next →</button>
+          </div>
+        </form>
+        <div class="intake-done" id="intakeDone">
+          <div class="e">🎉</div>
+          <h3>All done!</h3>
+          <p id="doneMsg">Thanks! Your intake is in — we'll text you to confirm your pet's mobile grooming appointment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="wrap reveal">
+      <h2>Give your pet the spa day they deserve.</h2>
+      <p>Serving Nassau &amp; Suffolk County — call or text us today.</p>
+      <a href="tel:+19173449244" class="btn">📞 (917) 344-9244</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand"><svg class="m" viewBox="0 0 44 44" fill="none" style="width:36px;height:36px"><rect width="44" height="44" rx="13" fill="#4f8268"/><path d="M22 32c-4 0-7-2.5-7-5.5 0-2.3 2-3.5 3.5-4.8C19.6 20.6 20.6 19 22 19s2.4 1.6 3.5 2.7C27 23 29 24.2 29 26.5c0 3-3 5.5-7 5.5z" fill="#f7f2e8"/><circle cx="10.5" cy="21.5" r="2.3" fill="#f2b705"/><circle cx="33.5" cy="21.5" r="2.3" fill="#f2b705"/></svg><b>LaundroMutt<small style="color:var(--sun)">Mobile Grooming</small></b></span>
+    <div class="fl">
+      <a href="#how">How It Works</a>
+      <a href="#services">Services</a>
+      <a href="#book">Book</a>
+      <a href="https://www.facebook.com/LaundroMuttMobileNY/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div class="fb">© 2026 LaundroMutt Mobile Grooming Inc. · All-natural mobile pet grooming · Nassau &amp; Suffolk County, NY · (917) 344-9244</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+
+  document.querySelectorAll('#svcChips .chip').forEach(function(ch){
+    var cb=ch.querySelector('input'); var sync=function(){ch.classList.toggle('on',cb.checked)};sync();
+    ch.addEventListener('click',function(e){if(e.target!==cb){cb.checked=!cb.checked;}sync();});
+  });
+
+  // multi-step intake
+  var steps=document.querySelectorAll('.step-q'), prog=document.querySelectorAll('#prog i');
+  var cur=0, back=document.getElementById('backBtn'), next=document.getElementById('nextBtn');
+  function show(){
+    steps.forEach(function(s,i){s.classList.toggle('on',i===cur)});
+    prog.forEach(function(p,i){p.classList.toggle('on',i<=cur)});
+    back.style.visibility=cur===0?'hidden':'visible';
+    next.textContent=cur===steps.length-1?'Finish 🎉':'Next →';
+  }
+  function valid(){
+    if(cur===0){var p=document.getElementById('pet');if(!p.value){p.reportValidity();return false;}}
+    if(cur===2){var n=document.getElementById('name'),ph=document.getElementById('phone');if(!n.value){n.reportValidity();return false;}if(!ph.value){ph.reportValidity();return false;}}
+    return true;
+  }
+  next.addEventListener('click',function(){
+    if(!valid())return;
+    if(cur<steps.length-1){cur++;show();}
+    else{
+      var pet=document.getElementById('pet').value||'your pet';
+      document.getElementById('doneMsg').textContent='Thanks! '+pet+'’s intake is in — we’ll text you to confirm the mobile grooming appointment.';
+      document.getElementById('intakeForm').style.display='none';
+      document.getElementById('prog').style.display='none';
+      document.getElementById('intakeDone').classList.add('on');
+    }
+  });
+  back.addEventListener('click',function(){if(cur>0){cur--;show();}});
+  show();
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
